@@ -1,6 +1,6 @@
-﻿# How the ZČU reader works
+# How the ZČU Courseware and STAG MCP server works
 
-[Back to setup](README.md)
+[Overview](README.md) · [Getting started](GETTING_STARTED.md)
 
 VS Code starts a local Node.js process and talks to it through standard input and output (stdio). The server doesn't open a network port, sync in the background or crawl the university sites.
 

@@ -1,6 +1,6 @@
 {
   "servers": {
-    "zcu": {
+    "zcu-courseware-stag": {
       "type": "stdio",
       "command": "node",
       "args": ["${workspaceFolder}/server.mjs"]

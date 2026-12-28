@@ -1,6 +1,36 @@
+# Dependencies and local configuration
 node_modules/
-*.tmp
 .env*
+!.env.example
+.npmrc
+.vscode/*
+!.vscode/mcp.json
+
+# Local login state and browser data
 *.bin
+session*.json
+cookies*.json
+storageState*.json
+storage-state*.json
+auth.json
+.auth/
+playwright/.auth/
+browser-profile/
+user-data-dir/
+
+# Debug output can contain private URLs or course data
+*.tmp
+*.log
+*.har
+*.har.zip
+trace*.zip
 playwright-report/
+test-results/
+coverage/
+downloads/
+screenshots/
+
+# OS metadata
+.DS_Store
+Thumbs.db
 

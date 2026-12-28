@@ -1,5 +1,5 @@
 {
-  "name": "zcu_courseware_mcp",
+  "name": "zcu_courseware_stag_mcp",
   "version": "1.0.0",
   "description": "Read-only ZCU Courseware and STAG MCP server",
   "main": "server.mjs",
